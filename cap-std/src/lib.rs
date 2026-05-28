@@ -25,8 +25,6 @@
 #![deny(missing_docs)]
 #![cfg_attr(docsrs, feature(doc_cfg, doc_auto_cfg))]
 #![cfg_attr(target_os = "wasi", feature(wasi_ext))]
-#![cfg_attr(can_vector, feature(can_vector))]
-#![cfg_attr(write_all_vectored, feature(write_all_vectored))]
 #![doc(
     html_logo_url = "https://raw.githubusercontent.com/bytecodealliance/cap-std/main/media/cap-std.svg"
 )]
